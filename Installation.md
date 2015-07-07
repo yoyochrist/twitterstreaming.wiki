@@ -1,0 +1,3 @@
+First you must connect with Twitter you must register account into https://apps.twitter.com/ and create new app. To get Consumer Key, Consumer Secret, Access Token, and Access Token Secret, go to tab Keys and Access Token and generate key, if it's not available.
+
+Second, download twitter4j from http://twitter4j.org/archives/twitter4j-4.0.4.zip and extract it somewhere like C:/twitter4j (Windows) or /home/yoyochrist/workspace/twitter4j (linux). After that, from eclipse add "Java Build Path" add JARs and import twitter4j jar library from lib folder.
