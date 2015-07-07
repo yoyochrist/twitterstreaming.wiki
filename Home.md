@@ -1,4 +1,5 @@
 Welcome to the twitterstreaming wiki!
 
 TOC
-Installation
+
+[Installation](https://github.com/yoyochrist/twitterstreaming/wiki/Installation)
